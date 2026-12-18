@@ -10,7 +10,7 @@
 ![Python](https://img.shields.io/badge/python-3.12-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
-**[▶ Try the live app](https://YOUR-APP.streamlit.app)**
+**[▶ Try the live app]([https://YOUR-APP.streamlit.app](https://mindscan-440.streamlit.app/))**
 
 </div>
 
